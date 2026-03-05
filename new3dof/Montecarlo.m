@@ -3,7 +3,7 @@
 % T_data = ...
 
 % Simulation Parameters
-num_sims = 50;          % Number of Monte Carlo iterations
+num_sims = 4;          % Number of Monte Carlo iterations
 thrust_var = 0.13;      % +/- 13%
 time_var = 0.15;        % +/- 15%
 
